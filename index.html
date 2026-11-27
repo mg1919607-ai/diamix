@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIAMIX - Recargas Oficiales Free Fire</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+:root{--bg:#070510;--card:rgba(16,12,28,0.88);--card2:rgba(25,19,44,0.92);--purple:#c084fc;--green:#00e676;--green2:#00c853;--mp:#009ee3;--text:#f8fafc;--muted:#a1a1aa;--border:rgba(192,132,252,0.28)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Plus Jakarta Sans',sans-serif}
+body{background:var(--bg);color:var(--text);min-height:100vh;padding-bottom:60px;overflow-x:hidden}
+.space{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 25% 15%,rgba(168,85,247,0.24) 0%,transparent 48%),radial-gradient(circle at 80% 75%,rgba(0,230,118,0.12) 0%,transparent 50%),radial-gradient(ellipse at bottom,#130c29 0%,#05030a 100%);overflow:hidden}
+.s1,.s2,.s3{position:absolute;top:0;left:0;border-radius:50%}
+.s1{width:2px;height:2px;box-shadow:25px 40px #fff,85px 120px #e879f9,150px 60px #fff,220px 180px #00e676,290px 90px #fff,340px 210px #c084fc,45px 260px #fff,115px 310px #e879f9,195px 280px #fff,265px 340px #fff,325px 390px #00e676,60px 440px #fff,140px 490px #c084fc,210px 450px #fff,285px 520px #e879f9,355px 560px #fff,30px 610px #fff,105px 660px #00e676,180px 620px #fff,250px 690px #c084fc,315px 730px #fff,70px 790px #e879f9,160px 830px #fff,240px 870px #00e676,330px 910px #fff;animation:fly 35s linear infinite}
+.s2{width:3px;height:3px;box-shadow:50px 80px #e879f9,170px 140px #fff,300px 50px #00e676,90px 230px #fff,240px 290px #c084fc,360px 320px #fff,40px 380px #e879f9,190px 420px #fff,310px 480px #00e676,120px 550px #fff,270px 600px #c084fc,75px 680px #fff,215px 740px #00e676,345px 790px #fff,135px 860px #e879f9,290px 930px #fff;animation:fly 22s linear infinite}
+.s3{width:1.5px;height:1.5px;box-shadow:15px 95px #fff,130px 35px #c084fc,275px 135px #fff,65px 195px #fff,205px 225px #00e676,335px 265px #fff,95px 345px #fff,235px 375px #e879f9,35px 465px #fff,175px 515px #fff,305px 545px #00e676,115px 635px #fff,255px 665px #fff,55px 755px #c084fc,195px 785px #fff,325px 825px #fff;animation:fly 50s linear infinite}
+@keyframes fly{from{transform:translateY(0)}to{transform:translateY(-950px)}}
+  header{background:rgba(10,7,20,0.92);backdrop-filter:blur(12px);padding:15px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50}
+.brand{font-family:'Chakra Petch',sans-serif;font-size:24px;font-weight:700;letter-spacing:1.5px;cursor:pointer;color:#fff}.brand span{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:10px;letter-spacing:3.5px;color:var(--purple);font-weight:800}
+.pill-top{border:1.5px solid var(--green);color:var(--green);background:rgba(0,230,118,0.12);padding:6px 12px;border-radius:99px;font-size:11px;font-weight:800;box-shadow:0 0 12px rgba(0,230,118,0.25)}
+.sub-bar{background:linear-gradient(90deg,rgba(192,132,252,0.16),rgba(0,230,118,0.14));text-align:center;padding:8px;font-size:12px;font-weight:700;color:#f3e8ff;border-bottom:1px solid var(--border)}
+.wrap{max-width:480px;margin:0 auto;padding:16px 14px}
+.scr{display:none}.scr.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.box{background:var(--card);backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:18px;padding:16px;margin-bottom:16px;box-shadow:0 10px 28px rgba(0,0,0,0.55)}
+.hero-ff{position:relative;border:1.5px solid rgba(192,132,252,0.55);border-radius:20px;overflow:hidden;margin-bottom:16px;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;padding:22px 18px;background:linear-gradient(to top,#070510 12%,rgba(7,5,16,0.35) 55%,rgba(168,85,247,0.25) 100%),url('ba853d28a112b384d52cb260976ef5aa.jpg') center 22%/cover;box-shadow:0 0 30px rgba(192,132,252,0.28)}
+.tag-g{display:inline-flex;align-items:center;gap:5px;width:fit-content;background:rgba(0,230,118,0.18);border:1px solid var(--green);color:var(--green);font-size:10px;font-weight:800;padding:4px 10px;border-radius:99px;margin-bottom:8px;backdrop-filter:blur(4px)}
+.hero-ff h2{font-family:'Chakra Petch',sans-serif;font-size:34px;font-weight:700;color:#fff;line-height:1;margin-bottom:6px;text-shadow:0 2px 14px #000}
+.hero-ff p{font-size:12px;color:#e9d5ff;margin-bottom:14px;text-shadow:0 1px 6px #000}
+.btn-green{width:100%;background:linear-gradient(135deg,#69f0ae,var(--green),var(--green2));color:#022c16;border:none;padding:14px 22px;border-radius:12px;font-size:15px;font-weight:900;cursor:pointer;text-transform:uppercase;box-shadow:0 0 20px rgba(0,230,118,0.45)}
+.stats-strip{display:flex;justify-content:space-around;background:rgba(16,12,28,0.82);border:1px solid var(--border);border-radius:14px;padding:10px;margin-bottom:16px;text-align:center}
+.st-item strong{display:block;font-size:15px;color:var(--green);font-weight:900}
+.st-item span{font-size:10px;color:var(--muted);font-weight:700;text-transform:uppercase}
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.t-card{background:var(--card2);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:12px;display:flex;align-items:center;gap:10px}
+.t-ico{width:36px;height:36px;border-radius:10px;background:rgba(192,132,252,0.14);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;position:relative}
+.t-chk{position:absolute;bottom:-3px;right:-3px;background:var(--green);color:#022c16;width:15px;height:15px;border-radius:50%;font-size:10px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.t-txt strong{display:block;font-size:12px;font-weight:800;color:#fff}
+.t-txt span{font-size:10px;color:var(--muted)}
+.mp-badge{border:1px solid rgba(0,158,227,0.45);background:rgba(0,158,227,0.14);padding:11px 22px;border-radius:12px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:#fff}
+.step-h{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-size:16px;font-weight:800}
+.num{background:linear-gradient(135deg,#69f0ae,var(--green));color:#022c16;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;flex-shrink:0}
+.id-row{display:flex;gap:8px;width:100%}
+.id-row input{flex:1;min-width:0;background:#070510;border:1px solid var(--border);color:#fff;padding:13px 12px;border-radius:12px;font-size:15px;font-weight:700;outline:none}
+.id-row input:focus{border-color:var(--green)}
+.btn-ver{background:linear-gradient(135deg,#69f0ae,var(--green));color:#022c16;border:none;padding:0 16px;border-radius:12px;font-size:13px;font-weight:900;cursor:pointer;flex-shrink:0}
+.id-ok{display:none;margin-top:12px;border:1.5px solid var(--green);background:rgba(0,230,118,0.12);color:var(--green);padding:11px 14px;border-radius:12px;font-size:13px;font-weight:800}
+.cat-t{color:var(--purple);font-size:12px;font-weight:800;letter-spacing:1px;margin:18px 0 10px;border-bottom:1px solid var(--border);padding-bottom:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:var(--card2);border:1.5px solid rgba(192,132,252,0.18);border-radius:14px;padding:14px 10px;text-align:center;cursor:pointer;transition:0.15s}
+.card.sel{border:2px solid var(--green);background:rgba(0,230,118,0.14);box-shadow:0 0 16px rgba(0,230,118,0.3)}
+.ico{width:34px;height:34px;margin:0 auto 8px;display:block}
+.c-name{font-size:13px;font-weight:700;margin-bottom:4px}
+.c-price{font-size:16px;font-weight:900;color:var(--green)}
+.btn-big{width:100%;background:linear-gradient(135deg,#69f0ae,var(--green),var(--green2));color:#022c16;border:none;padding:16px;border-radius:14px;font-size:15px;font-weight:900;cursor:pointer;text-transform:uppercase;box-shadow:0 0 20px rgba(0,230,118,0.4)}
+.btn-big:disabled{background:#1f1b2e;color:#6b7280;cursor:not-allowed;box-shadow:none}
+.back{background:var(--card2);border:1px solid var(--border);color:#e9d5ff;padding:8px 14px;border-radius:10px;margin-bottom:14px;font-size:13px;font-weight:700;cursor:pointer}
+.mp-opt{background:var(--card2);border:1.5px solid var(--border);border-radius:14px;padding:14px;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.mp-opt.chk{border-color:var(--mp);background:rgba(0,158,227,0.16)}
+.chk-b{width:24px;height:24px;border:2px solid var(--mp);border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:900}
+.mp-opt.chk .chk-b{background:var(--mp);color:#fff}
+.sum{display:none;margin-top:16px;background:#070510;border:1.5px solid var(--green);border-radius:14px;padding:16px}
+.s-row{display:flex;justify-content:space-between;margin-bottom:10px;font-size:14px;color:var(--muted)}
+.s-tot{border-top:1px solid var(--border);padding-top:12px;margin-top:10px;display:flex;justify-content:space-between;align-items:center}
+.btn-mp{width:100%;background:var(--mp);color:#fff;border:none;padding:15px;border-radius:12px;font-size:15px;font-weight:800;margin-top:14px;cursor:pointer}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.88);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.m-box{background:#120d21;border:1.5px solid var(--purple);border-radius:18px;max-width:400px;width:100%;padding:20px;text-align:center}
+.cp-row{background:#070510;border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;text-align:left}
+.btn-cp{background:var(--green);color:#022c16;border:none;padding:6px 12px;border-radius:6px;font-size:12px;font-weight:900;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="space"><div class="s1"></div><div class="s2"></div><div class="s3"></div></div>
+<header><div class="brand" onclick="go('s1')">DIAMIX<span>RECARGAS</span></div><div class="pill-top">&#9889; ENTREGA INMEDIATA</div></header>
+<div class="sub-bar">Recarga Directa al ID &bull; Sin Login ni Contrase&ntilde;a</div>
+<div class="wrap">
+<div id="s1" class="scr on">
+<div class="hero-ff">
+<div class="tag-g">&#9679; EN L&Iacute;NEA 24/7</div>
+<h2>FREE FIRE</h2>
+<p>Diamantes, Pase Booyah, Cajas y Tokens Evo al instante.</p>
+<button class="btn-green" onclick="go('s2')">IR A COMPRAR</button>
+</div>
+<div class="stats-strip">
+<div class="st-item"><strong>+1.450</strong><span>Recargas Hoy</span></div>
+<div class="st-item"><strong>&lt; 2 min</strong><span>Tiempo Entrega</span></div>
+<div class="st-item"><strong>100%</strong><span>Clientes Felices</span></div>
+</div>
+<div class="box">
+<div class="trust-grid">
+<div class="t-card"><div class="t-ico">&#128722;<div class="t-chk">&#10004;</div></div><div class="t-txt"><strong>Pago Seguro</strong><span>Protegido por MP</span></div></div>
+<div class="t-card"><div class="t-ico">&#9889;<div class="t-chk">&#10004;</div></div><div class="t-txt"><strong>Entrega Inmediata</strong><span>Directo a tu ID</span></div></div>
+<div class="t-card"><div class="t-ico">&#128737;<div class="t-chk">&#10004;</div></div><div class="t-txt"><strong>100% Oficial</strong><span>Sin riesgo de ban</span></div></div>
+<div class="t-card"><div class="t-ico">&#128176;<div class="t-chk">&#10004;</div></div><div class="t-txt"><strong>Precio Final</strong><span>$0 en impuestos</span></div></div>
+</div>
+</div>
+<div style="text-align:center;margin-top:16px">
+<div style="font-size:11px;color:var(--muted);font-weight:800;letter-spacing:1px;margin-bottom:8px">&Uacute;NICO MEDIO DE PAGO ACEPTADO</div>
+<div class="mp-badge"><span style="color:#009ee3;font-size:18px">&#129309;</span> Mercado Pago</div>
+</div>
+</div>
+<div id="s2" class="scr">
+<button class="back" onclick="go('s1')">&larr; Volver al inicio</button>
+<div class="box">
+<div class="step-h"><div class="num">1</div>Ingresa tu ID</div>
+<div class="id-row"><input type="number" id="pid" placeholder="Ej: 10689382391" oninput="rst()"><button class="btn-ver" onclick="ver()">Verificar</button></div>
+<p style="font-size:12px;color:var(--muted);margin-top:10px">Encu&eacute;ntralo en tu perfil dentro del juego, debajo de tu apodo.</p>
+<div id="id-ok" class="id-ok"></div>
+</div>
+<div class="box">
+<div class="step-h"><div class="num">2</div>Selecciona tu recarga</div>
+<div class="cat-t">DIAMANTES</div><div class="grid" id="g-d"></div>
+<div class="cat-t">PASE</div><div class="grid" id="g-p"></div>
+<div class="cat-t">CAJAS DE FRAGMENTOS DE EVO</div><div class="grid" id="g-c"></div>
+<div class="cat-t">TOKENS DE EVO</div><div class="grid" id="g-t"></div>
+</div>
+<button id="b-buy" class="btn-big" disabled onclick="toPay()">COMPRAR</button>
+  </div>
+  <div id="s3" class="scr">
+<button class="back" onclick="go('s2')">&larr; Cambiar paquete o ID</button>
+<div class="box">
+<div class="step-h"><div class="num">3</div>M&eacute;todo de pago</div>
+<div id="mp-opt" class="mp-opt" onclick="togMP()">
+<div style="display:flex;align-items:center;gap:12px"><div class="chk-b" id="mp-chk"></div><div><strong>Mercado Pago</strong><div style="font-size:12px;color:var(--muted)">Transferencia por Alias / CVU</div></div></div>
+<span style="background:var(--mp);padding:4px 8px;border-radius:6px;font-size:12px;font-weight:900">MP</span>
+</div>
+<div id="sum" class="sum">
+<div class="s-row"><span>ID Jugador:</span><strong id="sid" style="color:#fff">-</strong></div>
+<div class="s-row"><span>Cantidad / Paquete:</span><strong id="sit" style="color:#fff">-</strong></div>
+<div class="s-row"><span>Precio:</span><strong id="spr" style="color:var(--green)">$0</strong></div>
+<div class="s-row"><span>Impuestos:</span><strong style="color:var(--green)">$0</strong></div>
+<div class="s-tot"><strong style="font-size:16px">PRECIO FINAL</strong><strong id="sto" style="font-size:24px;color:var(--green)">$0</strong></div>
+<button class="btn-mp" onclick="document.getElementById('mod').style.display='flex'">PROCEDER AL PAGO</button>
+</div>
+</div>
+</div>
+</div>
+<div id="mod" class="modal">
+<div class="m-box">
+<h3 style="color:var(--purple);font-size:18px;margin-bottom:6px">Transfer&iacute; por Mercado Pago</h3>
+<p style="font-size:12px;color:var(--muted);margin-bottom:12px">Copi&aacute; los datos de <strong>DIAMIX</strong> y envi&aacute; el monto exacto.</p>
+<div class="cp-row"><div><small style="color:var(--muted);font-size:10px">MONTO EXACTO</small><br><strong id="mam" style="color:var(--green);font-size:18px">$0</strong><input type="hidden" id="ram"></div><button class="btn-cp" onclick="cp('ram')">Copiar</button></div>
+<div class="cp-row"><div><small style="color:var(--muted);font-size:10px">ALIAS</small><br><strong id="ali">diamix.recargas.mp</strong></div><button class="btn-cp" onclick="cp('ali')">Copiar</button></div>
+<div class="cp-row"><div><small style="color:var(--muted);font-size:10px">CVU</small><br><strong id="cvu" style="font-size:12px">0000003100014152324785</strong></div><button class="btn-cp" onclick="cp('cvu')">Copiar</button></div>
+<a href="https://mercadopago.com.ar" target="_blank"><button class="btn-mp" style="margin-top:10px">ABRIR MERCADO PAGO &#8599;</button></a>
+<button class="back" style="width:100%;margin-top:10px;margin-bottom:0" onclick="document.getElementById('mod').style.display='none'">Cerrar</button>
+</div>
+</div>
+<script>
+const svg={d:'<svg class="ico" viewBox="0 0 24 24" fill="#38bdf8"><path d="M6 2h12l4 7-10 13L2 9l4-7zm2.2 2L5.5 8.5h13L15.8 4H8.2zM12 19.2L17.8 10H6.2L12 19.2z"/></svg>',p:'<svg class="ico" viewBox="0 0 24 24" fill="#facc15"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/></svg>',c:'<svg class="ico" viewBox="0 0 24 24" fill="#c084fc"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8zm-9-2.7L18.2 8.7 12 12.2 5.8 8.7 12 5.3zM5 10.6l6 3.4v5.7l-6-3.4v-5.7zm8 9.1V14l6-3.4v5.7l-6 3.4z"/></svg>',t:'<svg class="ico" viewBox="0 0 24 24" fill="#e879f9"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71L12 2z"/></svg>'};
+const cat={d:[{n:"110 Diamantes",p:1600},{n:"341 Diamantes",p:4700},{n:"572 Diamantes",p:7800},{n:"1166 Diamantes",p:15200},{n:"2398 Diamantes",p:29500},{n:"6160 Diamantes",p:80000}],p:[{n:"Pase Booyah",p:4000}],c:[{n:"25 Cajas de Evo",p:13000},{n:"50 Cajas de Evo",p:25800},{n:"75 Cajas de Evo",p:40000},{n:"100 Cajas de Evo",p:53000}],t:[{n:"100 Token de Evo",p:11000},{n:"150 Token de Evo",p:16500},{n:"200 Token de Evo",p:23000},{n:"250 Token de Evo",p:27600},{n:"300 Token de Evo",p:33000},{n:"350 Token de Evo",p:40000},{n:"400 Token de Evo",p:45000},{n:"450 Token de Evo",p:50000},{n:"500 Token de Evo",p:60000}]};
+let ok=false,pid="",sel=null,mp=false;
+const f=n=>"$"+n.toLocaleString("es-AR");
+for(const[k,v]of Object.entries(cat)){const g=document.getElementById("g-"+k);v.forEach(x=>{const d=document.createElement("div");d.className="card";d.innerHTML=`${svg[k]}<div class="c-name">${x.n}</div><div class="c-price">${f(x.p)}</div>`;d.onclick=()=>{document.querySelectorAll(".card").forEach(c=>c.classList.remove("sel"));d.classList.add("sel");sel=x;chk()};g.appendChild(d)})}
+function go(s){document.querySelectorAll(".scr").forEach(x=>x.classList.remove("on"));document.getElementById(s).classList.add("on");window.scrollTo(0,0)}
+function rst(){ok=false;document.getElementById("id-ok").style.display="none";chk()}
+function ver(){const v=document.getElementById("pid").value.trim(),m=document.getElementById("id-ok");m.style.display="block";if(v.length<8||v.length>12){ok=false;m.style.borderColor="#ef4444";m.style.color="#ef4444";m.innerText="ID inv\u00e1lido (debe tener entre 8 y 12 n\u00fameros).";chk();return}m.style.borderColor="var(--green)";m.style.color="var(--green)";m.innerText="Verificando ID...";setTimeout(()=>{ok=true;pid=v;m.style.borderColor="var(--green)";m.style.color="var(--green)";m.innerText="ID "+v+" listo.";chk()},500)}
+function chk(){document.getElementById("b-buy").disabled=!(ok&&sel)}
+function toPay(){mp=false;document.getElementById("mp-opt").classList.remove("chk");document.getElementById("mp-chk").innerText="";document.getElementById("sum").style.display="none";document.getElementById("sid").innerText=pid;document.getElementById("sit").innerText=sel.n;document.getElementById("spr").innerText=f(sel.p);document.getElementById("sto").innerText=f(sel.p);document.getElementById("mam").innerText=f(sel.p);document.getElementById("ram").value=sel.p;go("s3")}
+function togMP(){mp=!mp;document.getElementById("mp-opt").classList.toggle("chk",mp);document.getElementById("mp-chk").innerText=mp?"\u2714":"";document.getElementById("sum").style.display=mp?"block":"none"}
+function cp(id){const e=document.getElementById(id),t=e.value||e.innerText;navigator.clipboard.writeText(t);alert("Copiado: "+t)}
+</script>
+</body>
+</html>
